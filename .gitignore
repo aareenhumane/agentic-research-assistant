@@ -1,0 +1,8 @@
+/.env
+/.venv
+/eval_results_20260816_220722.json
+/eval_results_20260816_225242.json
+/eval_results_20260817_023637.json
+/eval_results_partial.json
+/requirements.txt
+/__pycache__
